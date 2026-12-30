@@ -2,3 +2,5 @@ requests
 urllib3
 pycryptodome
 PySocks
+python 
+gunicorn
